@@ -21,6 +21,12 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
 
   return (
     <article>
+      <head>
+        <meta
+          name="cosmic-context"
+          content={JSON.stringify({ object_id: caseStudy.id, object_type: 'case-studies' })}
+        />
+      </head>
       <div className="gradient-bg text-white py-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Link href="/case-studies" className="inline-flex items-center text-blue-200 hover:text-white mb-6 text-sm">

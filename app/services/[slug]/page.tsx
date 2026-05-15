@@ -20,6 +20,12 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
   return (
     <article>
+      <head>
+        <meta
+          name="cosmic-context"
+          content={JSON.stringify({ object_id: service.id, object_type: 'services' })}
+        />
+      </head>
       <div className="gradient-bg text-white py-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <Link href="/services" className="inline-flex items-center text-blue-200 hover:text-white mb-6 text-sm">
