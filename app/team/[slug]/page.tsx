@@ -19,6 +19,12 @@ export default async function TeamMemberPage({ params }: { params: Promise<{ slu
 
   return (
     <div className="py-16">
+      <head>
+        <meta
+          name="cosmic-context"
+          content={JSON.stringify({ object_id: member.id, object_type: 'team-members' })}
+        />
+      </head>
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <Link href="/team" className="inline-flex items-center text-brand-600 hover:text-brand-700 mb-8 text-sm font-medium">
           ← Back to team
